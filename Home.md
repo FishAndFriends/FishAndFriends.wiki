@@ -1,7 +1,5 @@
 Welcome to the FishAndFriends wiki!
 
-Description 
-
 “Fish&Friends” est un site permettant de fédérer une communauté de passionnés de pêche. 
 
 Le site “Fish&Friends” est composé des grands domaines fonctionnels suivants :
