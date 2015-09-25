@@ -3,7 +3,7 @@
 Chaque millestone correspond à un Sprint. 
 ## Issue = User Story
 
-**En tant que** __
-**Je souhaite** __
-**Afin de** __
+**En tant que** _..._
+**Je souhaite** _..._
+**Afin de** _..._
 
