@@ -8,11 +8,13 @@ Je souhaite Faire ceci
 Afin de Bénéficier de cela
 ```
 ## Rôles
-Product Owner: Marc GAYOUT
-Scrum Master: Florent BERBIE
+* Product Owner: Marc GAYOUT
+* Scrum Master: Florent BERBIE
 
 
 # Validation
 Une User Story est considérée comme valider lorsque : 
-* elle remplie les tests d'acceptation
+* tests d'acceptation OK
+* tests unitaires OK
+* documentation OK
 
