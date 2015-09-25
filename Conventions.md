@@ -1,9 +1,18 @@
 # Organisation
-## Millestone = Sprint
-Chaque millestone correspond à un Sprint. 
-## Issue = User Story
+## Github
+Le projet est décomposé en Sprint (= Millestone) comprenant chacun des User Stories (= Issues). 
+Une User Story est rédigé selon le modèle suivant:
+```
+En tant que Utilisateur
+Je souhaite Faire ceci
+Afin de Bénéficier de cela
+```
+## Rôles
+Product Owner: Marc GAYOUT
+Scrum Master: Florent BERBIE
 
-**En tant que** _..._
-**Je souhaite** _..._
-**Afin de** _..._
+
+# Validation
+Une User Story est considérée comme valider lorsque : 
+* elle remplie les tests d'acceptation
 
